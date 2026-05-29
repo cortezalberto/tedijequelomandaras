@@ -1,0 +1,12 @@
+event_id: ev_145
+event_type: codigo_ejecutado
+event_ts: "2026-04-15T16:26:42.656264Z"
+seq: 7
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T16:23:00Z"
+  delta_desde_apertura_s: 222.7
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

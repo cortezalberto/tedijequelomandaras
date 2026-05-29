@@ -1,0 +1,13 @@
+event_id: ev_181
+event_type: anotacion_creada
+event_ts: "2026-04-15T21:46:09.889101Z"
+seq: 12
+payload:
+  content: voy a reescribir esta funcion con mis pa
+context:
+  episodio_abierto_ts: "2026-04-15T21:44:00Z"
+  delta_desde_apertura_s: 129.9
+  ultimo_tutor_respondio_ts: "2026-04-15T21:45:48.552287Z"
+  delta_desde_ultimo_tutor_s: 21.3
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

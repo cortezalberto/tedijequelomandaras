@@ -1,0 +1,12 @@
+event_id: ev_152
+event_type: edicion_codigo
+event_ts: "2026-04-15T19:39:22.464402Z"
+seq: 13
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T19:38:00Z"
+  delta_desde_apertura_s: 82.5
+  ultimo_tutor_respondio_ts: "2026-04-15T19:39:18.355179Z"
+  delta_desde_ultimo_tutor_s: 4.1
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

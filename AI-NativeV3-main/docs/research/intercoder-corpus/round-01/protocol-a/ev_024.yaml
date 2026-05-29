@@ -1,0 +1,12 @@
+event_id: ev_024
+event_type: lectura_enunciado
+event_ts: "2026-04-15T19:20:11.229593Z"
+seq: 1
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T19:20:00Z"
+  delta_desde_apertura_s: 11.2
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

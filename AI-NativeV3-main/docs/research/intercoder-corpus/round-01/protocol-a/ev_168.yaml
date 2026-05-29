@@ -1,0 +1,13 @@
+event_id: ev_168
+event_type: anotacion_creada
+event_ts: "2026-04-15T19:44:37.335389Z"
+seq: 12
+payload:
+  content: no entiendo del todo como iterar sobre e
+context:
+  episodio_abierto_ts: "2026-04-15T19:38:00Z"
+  delta_desde_apertura_s: 397.3
+  ultimo_tutor_respondio_ts: "2026-04-15T19:44:00.813518Z"
+  delta_desde_ultimo_tutor_s: 36.5
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

@@ -1,0 +1,12 @@
+event_id: ev_124
+event_type: codigo_ejecutado
+event_ts: "2026-04-15T18:30:42.798204Z"
+seq: 7
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T18:26:00Z"
+  delta_desde_apertura_s: 282.8
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

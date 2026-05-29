@@ -1,0 +1,13 @@
+event_id: ev_019
+event_type: anotacion_creada
+event_ts: "2026-04-15T18:14:21.649792Z"
+seq: 2
+payload:
+  content: anotacion rapida de lectura inicial ante
+context:
+  episodio_abierto_ts: "2026-04-15T18:14:00Z"
+  delta_desde_apertura_s: 21.6
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

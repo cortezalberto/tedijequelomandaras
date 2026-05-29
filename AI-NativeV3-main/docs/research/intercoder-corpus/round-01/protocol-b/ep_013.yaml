@@ -1,0 +1,17 @@
+episode_id: ep_013
+duracion_total_min: 38
+n_eventos: 43
+distribucion_niveles:
+  N1: 0.12
+  N2: 0.4
+  N3: 0.24
+  N4: 0.24
+cadena_eventos:
+  - { seq: 1, ts: "2026-04-16T15:35:00Z", event_type: episodio_abierto }
+  - { seq: 2, ts: "2026-04-16T15:35:20Z", event_type: lectura_enunciado }
+  - { seq: 43, ts: "2026-04-16T16:13:00Z", event_type: episodio_cerrado }
+prompts_estudiante:
+  # [GATEADO] prompts completos requieren --include-consent-records
+  # (decision metodologica 2: consentimiento informado especifico Protocolo B)
+categoria_propuesta_por_etiquetador: ___
+nota_libre: ___

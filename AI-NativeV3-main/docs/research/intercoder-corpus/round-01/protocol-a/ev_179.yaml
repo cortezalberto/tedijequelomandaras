@@ -1,0 +1,13 @@
+event_id: ev_179
+event_type: prompt_enviado
+event_ts: "2026-04-15T23:27:57.562830Z"
+seq: 10
+payload:
+  content: "podes mostrarme un ejemplo de como usar "
+context:
+  episodio_abierto_ts: "2026-04-15T23:23:00Z"
+  delta_desde_apertura_s: 297.6
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

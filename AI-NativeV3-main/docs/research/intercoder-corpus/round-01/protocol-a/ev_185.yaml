@@ -1,0 +1,12 @@
+event_id: ev_185
+event_type: edicion_codigo
+event_ts: "2026-04-15T19:11:30.535331Z"
+seq: 13
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T19:07:00Z"
+  delta_desde_apertura_s: 270.5
+  ultimo_tutor_respondio_ts: "2026-04-15T19:11:21.302814Z"
+  delta_desde_ultimo_tutor_s: 9.2
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

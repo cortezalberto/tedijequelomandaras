@@ -1,0 +1,13 @@
+event_id: ev_174
+event_type: anotacion_creada
+event_ts: "2026-04-15T17:40:04.618647Z"
+seq: 12
+payload:
+  content: anotacion rapida de lectura inicial ante
+context:
+  episodio_abierto_ts: "2026-04-15T17:34:00Z"
+  delta_desde_apertura_s: 364.6
+  ultimo_tutor_respondio_ts: "2026-04-15T17:39:52.778677Z"
+  delta_desde_ultimo_tutor_s: 11.8
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

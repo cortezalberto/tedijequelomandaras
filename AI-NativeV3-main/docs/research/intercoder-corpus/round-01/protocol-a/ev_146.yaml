@@ -1,0 +1,12 @@
+event_id: ev_146
+event_type: tests_ejecutados
+event_ts: "2026-04-15T14:53:39.962534Z"
+seq: 8
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T14:47:00Z"
+  delta_desde_apertura_s: 400.0
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

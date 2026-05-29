@@ -1,0 +1,12 @@
+event_id: ev_173
+event_type: edicion_codigo
+event_ts: "2026-04-15T19:59:03.164079Z"
+seq: 13
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T19:54:00Z"
+  delta_desde_apertura_s: 303.2
+  ultimo_tutor_respondio_ts: "2026-04-15T19:58:55.742002Z"
+  delta_desde_ultimo_tutor_s: 7.4
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

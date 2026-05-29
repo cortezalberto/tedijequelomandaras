@@ -1,0 +1,13 @@
+event_id: ev_177
+event_type: anotacion_creada
+event_ts: "2026-04-15T16:20:32.681745Z"
+seq: 12
+payload:
+  content: el tutor sugirio usar recursion pero qui
+context:
+  episodio_abierto_ts: "2026-04-15T16:19:00Z"
+  delta_desde_apertura_s: 92.7
+  ultimo_tutor_respondio_ts: "2026-04-15T16:20:07.049345Z"
+  delta_desde_ultimo_tutor_s: 25.6
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

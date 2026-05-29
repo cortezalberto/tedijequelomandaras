@@ -1,0 +1,12 @@
+event_id: ev_127
+event_type: codigo_ejecutado
+event_ts: "2026-04-15T19:18:34.806371Z"
+seq: 7
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T19:09:00Z"
+  delta_desde_apertura_s: 574.8
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

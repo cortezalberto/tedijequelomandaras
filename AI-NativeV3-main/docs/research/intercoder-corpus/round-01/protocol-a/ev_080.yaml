@@ -1,0 +1,12 @@
+event_id: ev_080
+event_type: edicion_codigo
+event_ts: "2026-04-15T17:02:59.774540Z"
+seq: 5
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T16:50:00Z"
+  delta_desde_apertura_s: 779.8
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

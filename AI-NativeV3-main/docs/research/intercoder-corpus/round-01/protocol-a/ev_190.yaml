@@ -1,0 +1,13 @@
+event_id: ev_190
+event_type: prompt_enviado
+event_ts: "2026-04-15T15:48:00.428339Z"
+seq: 10
+payload:
+  content: cual es la diferencia entre iterar con i
+context:
+  episodio_abierto_ts: "2026-04-15T15:46:00Z"
+  delta_desde_apertura_s: 120.4
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

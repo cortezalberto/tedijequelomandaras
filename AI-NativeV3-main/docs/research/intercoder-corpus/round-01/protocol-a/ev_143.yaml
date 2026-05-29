@@ -1,0 +1,12 @@
+event_id: ev_143
+event_type: codigo_ejecutado
+event_ts: "2026-04-15T18:30:57.550709Z"
+seq: 7
+payload:
+context:
+  episodio_abierto_ts: "2026-04-15T18:22:00Z"
+  delta_desde_apertura_s: 537.6
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

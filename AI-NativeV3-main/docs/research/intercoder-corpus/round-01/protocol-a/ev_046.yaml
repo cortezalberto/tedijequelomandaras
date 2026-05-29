@@ -1,0 +1,13 @@
+event_id: ev_046
+event_type: anotacion_creada
+event_ts: "2026-04-15T18:08:45.994096Z"
+seq: 2
+payload:
+  content: creo que el caso base de la recursion es
+context:
+  episodio_abierto_ts: "2026-04-15T18:08:00Z"
+  delta_desde_apertura_s: 46.0
+  ultimo_tutor_respondio_ts: null
+  delta_desde_ultimo_tutor_s: null
+nivel_propuesto_por_etiquetador: ___
+nota_libre: ___

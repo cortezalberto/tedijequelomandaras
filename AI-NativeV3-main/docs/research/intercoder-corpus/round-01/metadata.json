@@ -1,0 +1,70 @@
+{
+  "script": "scripts/select-intercoder-corpus.py",
+  "script_version": "1.0.0",
+  "generated_at": "2026-05-29T16:10:41.409305Z",
+  "mode": "full",
+  "seed": 20260520,
+  "dry_run": true,
+  "data_source": "synthetic",
+  "labeler_version": "1.2.0",
+  "classifier_config_hash": "PLACEHOLDER_DRY_RUN_no_real_classifier_config_hash",
+  "manual_version_expected": "1.1.0 (post-pre-calibracion); 1.0.0 vigente al generar",
+  "params": {
+    "n_events": 200,
+    "n_episodes": 50,
+    "truncate_content_chars": 40,
+    "include_consent_records": false
+  },
+  "open_methodological_decisions": {
+    "stratify_by_raw_event_type_complement": false,
+    "consent_protocol_b_required": true,
+    "underpopulated_stratum_policy": "take_all_available",
+    "within_stratum_selection": "random_seeded"
+  },
+  "protocol_a_strata": [
+    {
+      "level": "N1",
+      "requested": 50,
+      "available": 200,
+      "selected": 50
+    },
+    {
+      "level": "N2",
+      "requested": 50,
+      "available": 200,
+      "selected": 50
+    },
+    {
+      "level": "N3",
+      "requested": 50,
+      "available": 200,
+      "selected": 50
+    },
+    {
+      "level": "N4",
+      "requested": 50,
+      "available": 200,
+      "selected": 50
+    }
+  ],
+  "protocol_b_strata": [
+    {
+      "category": "apropiacion_reflexiva",
+      "requested": 17,
+      "available": 68,
+      "selected": 17
+    },
+    {
+      "category": "apropiacion_superficial",
+      "requested": 17,
+      "available": 68,
+      "selected": 17
+    },
+    {
+      "category": "delegacion_pasiva",
+      "requested": 16,
+      "available": 64,
+      "selected": 16
+    }
+  ]
+}
